@@ -1,5 +1,5 @@
-* [[Panamax|Home]]
-* [[Installing Panamax]]
+* [[Pinite|Home]]
+* [[Installing Pinite]]
   * [[Client - Mac OSX|Installing-Panamax#mac-os-x-1090-or-higher]]
   * [[Client - Ubuntu|Installing-Panamax#ubuntu-linux-1204-or-higher]]
   * [[Client - Arch Linux|Installing-Panamax#arch-linux]]
