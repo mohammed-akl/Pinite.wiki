@@ -1,1 +1,28 @@
-Welcome to the Pinite wiki!
+* [[Panamax|Home]]
+* [[Installing Panamax]]
+  * [[Client - Mac OSX|Installing-Panamax#mac-os-x-1090-or-higher]]
+  * [[Client - Ubuntu|Installing-Panamax#ubuntu-linux-1204-or-higher]]
+  * [[Client - Arch Linux|Installing-Panamax#arch-linux]]
+  * [[Client - Debian|Installing-Panamax#debian-60-or-higher]]
+  * [[Client - Windows|Installing-Panamax#windows-with-cgywin]]
+  * [[Client - CoreOS|Installing-Panamax#installing-panamax-on-coreos]]
+  * [[Remote Agent|Panamax Remote Agent Installation]]
+  * [[Panamax CLI|Panamax-Remote-Agent-Installation#installing-the-panamax-cli]]
+* [[Public Templates|Panamax-Public-Templates]]
+  * [[Submitting a Template|Panamax-Public-Templates#submit-a-template]]
+* [[Known Issues|Known Issues]]
+* [[FAQs|FAQs]]
+* [[Contributing to Panamax|Contributing to Panamax]]
+  * [[Reporting Issues|Contributing-to-Panamax#reporting-issues]]
+  * [[Feature Requests|Contributing-to-Panamax#feature-requests]]
+* [[Architecture|Architecture]]
+* [[Release Notes|Release-Notes]]
+
+***
+
+* How To Videos:
+  * [[Install Panamax|Installing Panamax]]
+  * [[Create your first Application|How-To:-Create-your-first-Application]]
+  * [[Create a Template|How-To:-Make-a-Template]]
+  * [[Create Template Documentation|How-To:-Create-Template-Documentation]]
+  * [[Setup Port Forwarding on VirtualBox|How-To:-Port-Forwarding-on-VirtualBox]]
